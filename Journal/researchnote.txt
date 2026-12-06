@@ -1652,7 +1652,7 @@ To be continued at 2026.11.29/https://generaldirectory.biz/chat,forums,categ-415
 ];
 2026.10.25/https://uruky.com/docs/search-engine-providers?il=en : "Uruky does not rely on a single search index. You choose an ordered list of web and image search providers in your settings. When you search, Uruky queries providers in that order; if one returns too few results, it tries the next, and so on.", "Uruky does not offer Generative AI/LLM-based features. We also cannot control how partners build their products or what tooling they use internally; our commitment is about Uruky's product surface and which API modes we call.", "If they do not return enough results (only Mojeek, Mwmbl, and Uruky Site Search report an exact total; for others we estimate)", "Uruky Site Search, EUSP, Mojeek, Marginalia, Mwmbl, OURRS, and Linkup (in the "fast" mode Uruky uses) use keyword matching.
 Serper and PriEco appear to use semantic search. "
-uruky.com :2026.10.25/cyscan.io/scan/0415d0b1-120a-4d18-9d4e-80e34078db08 :  "Technology Stack Frameworks Tailwind CSS", "1	img	 tor-browser-stable.svg 	1.5 KB	16ms", 2026.10.25/websiteanalyzer.dev/results/qoan9j , 2026.10.25/hosting-checker.net/websites/uruky.com . Webserver: Hetzner Online GmbH, 2026.10.25/whois.com/whois/uruky.com : Registrar: OVH sas;
+uruky.com :2026.10.25/cyscan.io/scan/0415d0b1-120a-4d18-9d4e-80e34078db08 :  "Technology Stack Frameworks Tailwind CSS", "1	img	 tor-browser-stable.svg 	1.5 KB	16ms", 2026.10.25/websiteanalyzer.dev/results/qoan9j , 2026.10.25/hosting-checker.net/websites/uruky.com . Webserver: Hetzner Online GmbH, 2026.10.25/whois.com/whois/uruky.com : Registrar: OVH sas, 2026.12.06/w3techs.com/sites/info/uruky.com : "Top 10m among all websites", "JavaScript", "Structured Data Formats  The Open Graph protocol, originally developed by Facebook, is an RDFa-based format that enables any web page to become a rich object in a social graph.  Open Graph  Twitter/X Cards enable automatic attachment of photos, videos and media elements to tweets." (Uruky claims to be against social media yet uses their etch to be more reachable to X and Meta.);
 < source (news.onbrn.com) of demo (https://site-search.uruky.com) of uruky: 2026.10.25/cyscan.io/scan/6237b91f-414b-4d4b-a2f2-4c9d057bb730 : "Technology Stack Frameworks Not detected", https://websiteanalyzer.dev/results/n03y24 , https://hosting-checker.net/websites/news.onbrn.com : Webserver: Hetzner Online GmbH Incoming Mailserver : OVH SAS, Outgoing Mailserver: OVH SAS DEFT.COM Nameservers: OVH SAS SSL Certificate: Certificate Issuer, Intermediate Certificate, Root Certificate , 2026.10.25/whois.com/whois/onbrn.com : Registrar: OVH sas;
 2026.10.25/news.ycombinator.com/item?id=49155492 : hister.org , 2026.10.25/hosting-checker.net/websites/hister.org , 2026.10.25/whois.com/whois/hister.org , 2026.10.25/cyscan.io/scan/9d8ef08b-da5f-43fa-98cb-7bfe95731b0c : "Hister is a private, self hosted search engine for the pages you visit and the files you keep. Search from the web, terminal, command line, or MCP.", "Technology Stack Frameworks Svelte";
 from 2026.11.01-02/https://raw.githubusercontent.com/Fengsemul/notes/refs/heads/main/Journal/Notes2_Counterfactcheckjournalism : [
@@ -1679,7 +1679,7 @@ querycat.com ", "Proudly Powered by GKJ.com", not search engine nor directory 20
 2026.11.15/cyscan.io/scan/3cf15f3a-514b-41b8-a86a-e44f8e4b9ed5 : "Technology Stack Frameworks Not detected", (2026.11.30: I don't know where it belongs now, since "Scan not found". I assume it's when I messed up copy&pasting once and wondering where the text-parts belong or so.;
 2026.11.16/https://www.osmikon.de/ : 40% LibreJS because ebpage can't go to search-function with LibreJS alone., 2026.11.16/cyscan.io/scan/c8ad28b5-614b-463b-82d8-e1f20c6ccdbb : "Technology Stack Frameworks jQueryBootstrap Analytics Matomo CDN Not detected", "linkedin.svg https://www.osmikon.de/typo3conf/sites/www.osmikon.de/img/li... mastodon.svg", "17	script	 bsbNoFingerprintMatomo.js", "41	img	 socialmedia.svg", 2026.11.16/website.informer.com/domains/osmikon.de : "430.1K  Global Rank", 1 star, "Registar  DENIC eG", 2026.11.16/hosting-checker.net/websites/osmikon.de : Webserver: Leibniz-Rechenzentrum, Incoming Mailserver: Verein zur Foerderung eines Deutschen Forschungsnetzes e.V., Nameservers: CESNET z.s.p.o., Leibniz-Rechenzentrum, "Root Certificate  Organization     Hellenic Academic and Research Institutions CA Certificate Name     HARICA TLS RSA Root CA 2021 Country     Flag of GreeceGreece", 2026.11.16/whois.com/whois/osmikon.de : "Nserver: dns1.lrz.de", 2026.11.16/osmikon.de/osmikonsearch/ 100% LibreJS, 2026.11.29/W3Techs Web Technologies: "Client-side Language JavaScript", "Site Elements	External CSS, Embedded CSS, Inline CSS, more...", 2026.12.06/w3techs.com/sites/info/osmikon.de : "Top 10m among all websites", "WebP is an image format that provides lossless and lossy compression, developed by Google.", 2026.11.29/https://toshost.com/website-analyzer?url=https%3A%2F%2Fwww.osmikon.de%2F : " Nameservers     dns1.lrz.de, dns2.lrz.bayern, dns3.lrz.eu A record     129.187.236.17 Mail (MX)     smtp.bsb-muenchen.de ", " Apple touch icon Missing", "No legacy plugins (Flash/embed) None", " Open Graph tags Missing Twitter Card Missing ", "SSL issuer     Hellenic Academic and Research Institutions CA", " Web server     Apache Powered by     — Hosting / network     LRZ-MUNICH (AS12816) ", 2026.12.06/techstackdetector.com/site/osmikon.de/ : "No AI builder evidence found", " Apache HTTP Server  Open-source cross-platform web server Server 95% confidence Evidence (1 signal)";
 2026.11.16/www.gov.uk : uBlock: yandex.ru , 2026.11.16/https://website.informer.com/domains/www.gov.uk : " 138  Global Rank 1.6M  Daily Visitors ", 5 stars, "Hosting Company: Fastly", Inc., " Owner  UK Cabinet Office Registar  Nominet UK ", 2026.11.16/hosting-checker.net/websites/gov.uk : Nameservers: Vercara, LLC, , Nominet UK, 2026.11.16/cyscan.io/scan/b9b75209-e189-4af9-bc1f-afc0e3b3c078 : "Technology Stack Frameworks Not detected", https://www.whois.com/whois/government.ru : admin-contact: http://www.cctld.ru , 2026.11.16/hosting-checker.net/websites/government.ru : Webserver: Mailserver: The Federal Guard Service of the Russian Federation, Nameservers: Join-stock company "Internet Exchange"MSK-IX", The Federal Guard Service of the Russian Federation, https://website.informer.com/domains/government.ru : " 2.7K  Global Rank 49.8K  Daily Visitors", 5 stars, "Hosting Company: RUSSIAN STATE INTERNET NETWORK", Owner:  Special Communications and Information Service of the Federal Guard Service of the Russian Federation (Spetssvyaz FSO RF), "state  REGISTERED, DELEGATED, VERIFIED";
-2026.11.16/torproject.org : 2026.11.16/w3techs.com/sites/info/torproject.org : "Web Hosting	Hetzner Data Center	Hetzner", 2026.11.16/website.informer.com/domains/torproject.org : " 1.2K  Global Rank 130.3K  Daily Visitors", 5 stars, "Hosting Company  Transferred to the RIPE region on 2018-08-28T00:42:30Z.", "Owner  REDACTED FOR PRIVACY (The Tor Project, Inc)", WHOIS: "Registrar  CSL Computer Service Langenbach GmbH d/b/a joker.com ", 2026.11.16/hosting-checker.net/websites/torproject.org : Mailservers: Quintex Alliance Consulting, 4 Nameservers: Hetzner Online GmbH, Quintex Alliance Consulting, Netnod AB, Vetenskapsradet / SUNET, 2026.11.16/cyscan.io/scan/45d4ca97-6b1d-4de9-8c64-51e7c727013e : "Subject Alternative Names web-fsn-01.torproject.org", "33	css	 github.png 	7.7 KB	21ms 34	css	 mastodon.png 	5.8 KB	21ms 35	css	 twitter.png 	5.8 KB	21ms 36	css	 instagram.png 	5.6 KB	21ms 37	css	 linkedin.png 	3.2 KB	20ms 38	css	 facebook.png 	2.3 KB	19ms"];
+2026.11.16/torproject.org : 2026.11.16/w3techs.com/sites/info/torproject.org : "Web Hosting	Hetzner Data Center	Hetzner", 2026.11.16/website.informer.com/domains/torproject.org : " 1.2K  Global Rank 130.3K  Daily Visitors", 5 stars, "Hosting Company  Transferred to the RIPE region on 2018-08-28T00:42:30Z.", "Owner  REDACTED FOR PRIVACY (The Tor Project, Inc)", WHOIS: "Registrar  CSL Computer Service Langenbach GmbH d/b/a joker.com ", 2026.11.16/hosting-checker.net/websites/torproject.org : Mailservers: Quintex Alliance Consulting, 4 Nameservers: Hetzner Online GmbH, Quintex Alliance Consulting, Netnod AB, Vetenskapsradet / SUNET, 2026.11.16/cyscan.io/scan/45d4ca97-6b1d-4de9-8c64-51e7c727013e : "Subject Alternative Names web-fsn-01.torproject.org", "33	css	 github.png 	7.7 KB	21ms 34	css	 mastodon.png 	5.8 KB	21ms 35	css	 twitter.png 	5.8 KB	21ms 36	css	 instagram.png 	5.6 KB	21ms 37	css	 linkedin.png 	3.2 KB	20ms 38	css	 facebook.png 	2.3 KB	19ms", 2026.12.06/w3techs.com/sites/info/torproject.org : "Top 100k among all websites", "JavaScript", "Brotli is a lossless compression algorithm developed by Google.", "The Open Graph protocol, originally developed by Facebook, is an RDFa-based format that enables any web page to become a rich object in a social graph.  Open Graph  Twitter/X Cards enable automatic attachment of photos, videos and media elements to tweets.  Twitter/X Cards", "WebP is an image format that provides lossless and lossy compression, developed by Google."];
 2026.11.29/conbiz.de/ : not search engine nor directory., 2026.11.29/https://hosting-checker.net/websites/conbiz.de/ : Webserver: IONOS SE, Incoming Mailserver: Deutsche Telekom AG, Nameservers: 2x RcodeZero Anycast DNS, SSL Certificate: Certificate Issuer: Let's Encrypt (USA), Intermediate Certificate: ISRG, Root Certificate: Internet Security Research Group: ISRG Root X1, 2026.11.29/https://radar.cloudflare.com/scan/682666a8-d3a2-438d-bac3-5bc7f80508c5/summary : "Top >200000 domains", "Technologies · 3 identified Icon	Name	Description 	Categories	More information Apache HTTP Server logo	 Apache HTTP Server (Web servers) 	Apache is a free and open-source cross-platform web server software. 	      Web servers  	More information Debian logo	 Debian (Operating systems) 	Debian is a Linux software which is a free open-source software. 	      Operating systems  	More information HSTS logo	 HSTS (Security) 	HTTP Strict Transport Security (HSTS) informs browsers that the site should only be accessed using HTTPS. 	      Security", 2026.11.29/https://cyscan.io/scan/64eb3488-4883-4291-8596-3ff95d68a50f : 100% 16x  "same-domain", "Technology Stack Frameworks Not detected", fonts/Quicksand-Bold.ttf 200, fonts/Barlow-SemiBold.ttf 200, fonts/Quicksand-Medium.ttf, 2026.11.29/https://toshost.com/website-analyzer?url=conbiz.de : Mail (MX)     mail.busche.de, "Open Graph tags Missing Twitter Card Missing ", " Web server     Apache/2.4.67 (Debian) Powered by     — Hosting / network     IONOS SE (AS8560) ";
 Search engines/directories who dont use GAFAMC & Wordpress directly:a
 
@@ -1953,52 +1953,52 @@ Top 17.8 million on Cloudflare: 2026.11.29/?ambradirectory.com, 2026.11.29/#affi
 too small index: site-search.uruky.com
 careful: https://repology.org/ for being RUS.,
 With LibreJS more static page.: #https://forum.hackliberty.org/search.html ; ?pinboard.in
-#just small Blogs: site-search.uruky.com ; torproject.org
+#just small Blogs: f   site-search.uruky.com ; f   torproject.org
 non-directory, non-search engine: 2026.11.29/conbiz.de;
 2026.12.06:
-2026.08.20/ 00https://ahmia.fi/
-2026.09.21/ 00https://smallerbizz.com/
-2026.09.27/ 00https://azlisted.com/
-2026.10.11/ 00http://files.mpoli.fi/
-2026.11.01/ 00vormweb.de
-2026.08.16/ 0nhttps://info-listings.com/
+2026.08.20/ 00 https://ahmia.fi/
+2026.09.21/ 00 https://smallerbizz.com/
+2026.09.27/ 00 https://azlisted.com/
+2026.10.11/ 00 http://files.mpoli.fi/
+2026.11.01/ 00 vormweb.de
+2026.08.16/ 0n https://info-listings.com/
 0ar http://illumirate.com/
 0ap digibib.net
-2026.08.28/ ?0http://wlddirectory.com/
-2026.09.27/ ?0http://www.directorytop.com/
-2026.09.27/ ?0http://www.directoryfind.net/
-2026.10.07/ 01base-search.net
-2026.10.09/ 01antykwariaty-antykwariat-antiquariat.waw.pl
-2026.10.11/ 01generaldirectory.biz
-2026.11.16/ 01osmikon.de
-2026.11.29/ 01ambradirectory.com
-2026.11.01/ 01ilor.com
-2026.09.08/ g?https://www.raziskovalec.com/
-2026.09.24/ g?https://www.buysellin.co.uk/
-2026.10.11/ redirect: g#ftp.funet.fi
-2026.11.02/ redirect: g nic.funet.fi
-2026.11.15/ g?wikileaks.org
-2026.11.02/ g?pinboard.in
-ga?https://www.metajob.de/
-ga?hbz-nrw.de
-#https://txtlinks.com/
-a#https://www.goguides.com/
-o#https://www.singaporesearchengine.com/
-#https://yusearch.com/
-#https://www.weddingservicecompanies.com/
-#https://search.f-droid.org/
-#https://lobste.rs/
-#https://directory.fsf.org/
-#https://mwmbl.org/
-#https://www.allthebizz.com/
-#https://yeandi.com/ : "Could not reach the site (curl 28)."
-#https://www.econbiz.de/
-#opendirectory.in
-#hackliberty.org
-#gutenberg.org
-#deutsche-digitale-bibliothek.de
-#crossasia.org
-#iwwb.de
+2026.08.28/ ?0 http://wlddirectory.com/
+2026.09.27/ ?0 http://www.directorytop.com/
+2026.09.27/ ?0 http://www.directoryfind.net/
+2026.10.07/ 01 base-search.net
+2026.10.09/ 01 antykwariaty-antykwariat-antiquariat.waw.pl
+2026.10.11/ 01 generaldirectory.biz
+2026.11.16/ 01 osmikon.de
+2026.11.29/ 01 ambradirectory.com
+2026.11.01/ 01 ilor.com
+2026.09.08/ g? https://www.raziskovalec.com/
+2026.09.24/ g? https://www.buysellin.co.uk/
+2026.10.11/ redirect: g# ftp.funet.fi
+2026.11.02/ redirect: g  nic.funet.fi
+2026.11.15/ g? wikileaks.org
+2026.11.02/ g? pinboard.in
+ga? https://www.metajob.de/
+ga? hbz-nrw.de
+# https://txtlinks.com/
+a# https://www.goguides.com/
+o# https://www.singaporesearchengine.com/
+# https://yusearch.com/
+# https://www.weddingservicecompanies.com/
+# https://search.f-droid.org/
+# https://lobste.rs/
+# https://directory.fsf.org/
+# https://mwmbl.org/
+# https://www.allthebizz.com/
+# https://yeandi.com/ : "Could not reach the site (curl 28)."
+# https://www.econbiz.de/
+# opendirectory.in
+# hackliberty.org
+# gutenberg.org
+# deutsche-digitale-bibliothek.de
+# crossasia.org
+# iwwb.de
 less mainstream, less government-related, non-Wordpress, relatively working, free, no login, non-GoDaddy, non-Alibaba, non-Tencent, non-Huawei, non-Akamai, relatively LibreJS-working, ignoring Mailservers, social widgets, apple-icon kinda, Google's tool for monitoring search performance kinda and indirectly-GAFAMC-related search engines:a
 
 personally ejected non-GAFAMC-related search engines:v
