@@ -233,6 +233,42 @@ I found this out by having "repo:ApeMV/AmongUsRevamped kill" in my GitHub-search
 Disbale vent enables imposters to vent for short before it getting abrupted.;
 Among Us Revamped-note:a
 
+Among Us Revamped issue-note:v
+2026.11.12/https://github.com/ApeMV/AmongUsRevamped/issues/84 : Suggestion: More counter-measures against bad bots and hackers :
+Between 2026-11-28 and 2026-12-01, unless I banned computer-players, looked for afk players and asked every to the bottom, there were players/bots who, when joined in a lobby, makes this game end in a Victory-screen and then my phone disconnects. 
+At 2026-11-30, one hacker them even changed map into something new (which was cool, just his troll-part and not asking anyone was the bad part). 
+That demonstrates that in theory, this mod could implement new maps. But this is not my point nor did I asked.
+Before that invasion, there was a spammer joining just to say "This is vibe-coded." or some message.
+Then there are the ones who in the first second of game knows all 3 imposters.
+
+Between 0-10, how well is this mod prepared for the next cybersecurity-attack on hosts?
+Since hackers these days (probably) use AI to code, would you too?
+Since you have the most experience with coding this mod, do you think that you can secure the hosts more or if the current status quo is the limit?
+
+I myself am no expert, so here's my take for brain-storming being open to revision:
+1. Automated Blacklist that traces the crash back to that player
+2. Bot-detection
+3. Players have to answer common-sense-questions from https://cs.nyu.edu/~davise/papers/WinogradSchemas/WSCollection.html in 20 seconds or so or they get banned.
+4. Auto-ban players who aren't on the bottom of lobby in certain time.
+5. Permitted and auto-banned categories of player-devices: Computer, Phone, Game-console, Globe, none. Like auto-ban computer users for hacker-prevention.
+6. Afk-detection on lobby
+7. Message-detection: If a player said something in 10 second, they are less likely a bot.
+8. Ban on hacker using teleportation.
+9. Banning players who are outside lobby.
+
+Sorry that I don't have more details. https://www.facebook.com/Innersloth/posts/admin-news-last-weekweekend-weve-been-working-on-fixes-to-tackle-the-bot-issues/1571971608288651/ acknowledges that. https://steamdb.info/patchnotes/26576233/ shows changes from Innersloth in 2 Dec 2026.
+https://www.reddit.com/r/AmongUs/comments/1y7uxxs/has_this_happened_to_anybody_else_or_is_it_just_me/ : " u/Devvywone avatar Devvywone OP • 13d ago  i didnt think it was hackers because every time i joined a lobby this happened (this happened 4 times in a row) and hide and seek works just fine.. weird.. 3 u/Exact_Wear_8303 avatar Exact_Wear_8303 • 13d ago  bots sending rpcs 3", "
+Chaelcrime • 13d ago
+Caused by bots running SceneChangeRPC while loading it’s a command that tells the game to change the Unity scene from playing a game to a different scene which will kick everyone 3
+", "Tridecane • 13d ago
+It’s actually crewcomplete all tasks rpc 2"
+
+Reason: "The rise of malicious hackers and bots in my estimate of regularly playing Among Us publicly but also the fact that LLMs makes hacking easier makes this suggestion relevant."
+
+Verification: "I confirm that this suggestion is not a previously denied duplicate.*
+I confirm that this feature does not exist yet.*"
+Among Us Revamped issue-note:a
+
 Among Us Revamped social-note:v
 2026.08.24/When I add too much tasks, the imposter with 0 kill cd and viper tends less to give up, but more ppl left, I think. As I made slightly more bearable tasks with -2 short tasks and player speed, I think the surrender of imps increased or more people noticed that logic. As I made 14 trackers VS 1 ss and bearable tasks, more 0 kill cd imposters gave up.
 Among Us Revamped social-note:a
